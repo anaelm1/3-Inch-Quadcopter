@@ -14,7 +14,7 @@ The inspiration behind this project was to reignite the interest in drones I had
 ## CAD Model
 The PCB is secured to the base plate using four M3 screws, with the battery fastened underneath using a Velcro strap. Cutouts on the base plate act as heat sinks for the MOSFETs. My name is embossed on the top plate.
 
-<img src="assets/Drone body pic.png" alt="Model" />
+<img src="assets/drone pcb.png" alt="Model" />
 
 *Designed in Autodesk Fusion 360.*
 
