@@ -558,7 +558,7 @@
       "netlist": "",
       "plot": "../production/",
       "specctra_dsn": "",
-      "step": "drone.stl",
+      "step": "drone.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
