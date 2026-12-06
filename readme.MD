@@ -25,10 +25,10 @@ The custom PCB was designed in KiCad. Power traces are wider  to safely handle h
 <img src="assets/schema 3.PNG" alt="Schematic" />
 
 ### PCB Layout
-<img src="assets/drone pic 10.PNG" alt="PCB Layout" />
+<img src="assets/4.PNG" alt="PCB Layout" />
 
 ### 3D Render
-<img src="assets/pcb 3d 2.PNG" alt="3D Render" />
+<img src="assets/3.PNG" alt="3D Render" />
 
 ## Firmware Overview
 The firmware is written in the Arduino IDE. It implements a deterministic PID control loop and Wi-Fi initialization to work with the ESP-Drone mobile app.
