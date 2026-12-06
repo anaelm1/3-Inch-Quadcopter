@@ -3,7 +3,7 @@ title: "Quadcopter"
 github: "https://github.com/anaelm1/Basic-Quadcopter"
 description: "This is the first project in my drone journey. I am starting off with a basic Quadcopter with a custom PCB, 3D printed body, and a controller. \n\nAfter doing this project, I will start a more advanced FPV drone followed by a delivery drone. The reason for all this is to reignite my interest in drones which I had when I was younger and also use it as a showcase project for my intended majors (mechanical & aeronauticalengineering). "
 created_at: "2026-09-22"
-total_time: "19h 30m"
+total_time: "20h 30m"
 ---
 
 # October 26, 2026: I researched on the components' selection
@@ -171,3 +171,12 @@ Now the project is completely finished, and the only thing left to do is to subm
 ![](https://fabricate.hackclub-assets.com/799d4b0e26b3f0ff2de98ae2f6ca92f6150d8b83fa6b72894d4f55085333f426/image-png/code.PNG)
 
 **Total time spent: 2h**
+
+# December 6, 2026: Changed the ESP32 C3 positioning and rerouted everything
+<!-- fabricate:entry 4908 -->
+
+I changed the place of the esp32 c3 to the corner, so that the port is open. After that, I had to reroute all the wires which was really annoying! Also, added the pcb to the fusion design as requested.
+
+![](https://fabricate.hackclub-assets.com/6b70050e7bc6c836542d1462fdfa6d66054231d6df2d1ae58ac566f92e3ac703/image-png/Capture.PNG)
+
+**Total time spent: 1h**
